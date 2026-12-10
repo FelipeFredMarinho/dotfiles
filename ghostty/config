@@ -48,8 +48,13 @@
 # # Just for example:
 # resize-overlay-duration = 4s 200ms
 # Janela
-background-opacity = 0.6
-window-decoration = true
+background-opacity = 0.9
+background-blur = true
+window-decoration = false
+window-theme = ghostty
+# window-titlebar-background = #2d3139
+
+
 
 # Fonte
 font-size = 13
